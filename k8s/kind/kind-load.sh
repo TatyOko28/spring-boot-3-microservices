@@ -26,10 +26,4 @@ kind load docker-image -n microservices mysql:8
 kind load docker-image -n microservices quay.io/keycloak/keycloak:24.0.1
 kind load docker-image -n microservices grafana/loki:main
 kind load docker-image -n microservices prom/prometheus:v2.46.0
-kind load docker-image -n microservices grafana/tempo:2.2.2
-kind load docker-image -n microservices grafana/grafana:10.1.0
-kind load docker-image -n microservices saiupadhyayula007/new-api-gateway:latest
-kind load docker-image -n microservices saiupadhyayula007/new-product-service:latest
-kind load docker-image -n microservices saiupadhyayula007/new-order-service:latest
-kind load docker-image -n microservices saiupadhyayula007/new-inventory-service:latest
-kind load docker-image -n microservices saiupadhyayula007/new-notification-service:latest
+
